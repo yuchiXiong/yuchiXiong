@@ -27,4 +27,6 @@
 
 #### Recent Digests
 
-[看过奥德赛](https://movie.douban.com/subject/36808876/) - 2026-09-01
+[看过大明王朝1566](https://movie.douban.com/subject/2210001/) - 2026-10-01
+
+[看过假面骑士ZZZ](https://movie.douban.com/subject/37284436/) - 2026-10-01
