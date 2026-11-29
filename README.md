@@ -26,3 +26,5 @@
 [上帝搬石头：关于三值逻辑的一些胡思……](https://xiongyuchi.com/2026/02/24/shang-di-ban-shi-tou-guan-yu-san-zhi-luo-ji-de-yi-xie-hu-si/) - 2026-02-24
 
 #### Recent Digests
+
+[看过末代皇帝](https://movie.douban.com/subject/1293172/) - 2026-11-28
